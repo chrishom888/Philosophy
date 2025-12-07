@@ -1,0 +1,278 @@
+body{padding: 20px;background: #FFFFF;color: #222;text-align: center;font-family: Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;
+font-size: 14px;}
+p{margin: 0;padding: 5 0px;font-weight:normal;font-size:14px}
+p2{margin: 0;padding: 5 0px;font-weight:normal;font-size:12px}
+h1{margin: 0;padding: 5 0px;font-weight:normal;font-size: 24px;line-height:1;color: #222;font-variant:small-caps}
+h2{margin: 0;padding: 5 0px;font-weight:normal;font-size: 18px;line-height:1;color: #222;font-variant:small-caps}
+h3{margin: 0;padding: 5 0px;font-weight:normal;font-size: 16px;line-height:1;color: #222;font-variant:small-caps}
+
+
+
+#contact {
+  display: block;
+}
+
+#papers {
+  display: none;
+}
+
+#courses {
+  display: none;
+}
+
+
+#ineffabilityabstract {
+  display: none;
+}
+#deseabstract {
+  display: none;
+}
+#anomalyabstract {
+  display: none;
+}
+#semanticsabstract {
+  display: none;
+}
+#proceduralabstract {
+  display: none;
+}
+#gapabstract {
+  display: none;
+}
+#blackmailabstract {
+  display: none;
+}
+#dereabstract {
+  display: none;
+}
+
+
+#2011 {
+  display: block;
+}
+
+#2010 {
+  display: none;
+}
+
+#2009 {
+  display: none;
+}
+
+
+
+
+a.inner  {		font: 14px Garamond, Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+a.inner:link  {
+	color: #7DD2D5;
+	text-decoration: none;
+	outline: none;
+	font-family: Garamond, "Gill Sans", Verdana, Helvetica, sans-serif;
+	font-size: 14px;
+}
+
+a.inner:visited  {	font: 14px Garamond, Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+a.inner:hover  {	font: 14px Garamond, Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #707070;
+    			text-decoration:none;
+			outline:none
+}
+a.inner:active  {
+	color: #7DD2D5;
+	text-decoration: none;
+	outline: none;
+	font-family: Garamond, "Gill Sans", Verdana, Helvetica, sans-serif;
+	font-size: 14px;
+}
+
+
+
+
+
+a.mini  {		font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+
+
+a.mini:link  {		font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+
+a.mini:visited  {	font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+a.mini:hover  {	font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #707070;
+    			text-decoration:none;
+			outline:none
+}
+a.mini:active  {
+	font: 12px Gill Sans, Verdana, Helvetica, sans-serif;
+	color: #000000;
+	text-decoration: none;
+	outline: none
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+li {
+  margin-top: 10px;
+  color: 222;
+  font-size: 14px;
+}
+
+a.heading	{	font: 18px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+
+}
+
+a.heading:link  {
+	color: #7DD2D5;
+	text-decoration: none;
+	outline: none;
+	font-family: Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;
+	font-size: 18px;
+}
+
+
+a.heading:visited  {	font: 18px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;  
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+a.heading:hover  {	font: 18px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif; 
+			color: #707070;
+    			text-decoration:none;
+			outline:none
+}
+
+a.heading:active  {
+	font: 18px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;
+	color: #7DD2D5;
+	text-decoration: none;
+	outline: none
+}
+
+
+
+
+
+
+
+a.heading2	{	font: 16px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+
+}
+
+a.heading2:link  {
+	color: #7DD2D5;
+	text-decoration: none;
+	outline: none;
+	font-family: Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;
+	font-size: 16px;
+}
+
+
+a.heading2:visited  {	font: 16px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;  
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+a.heading2:hover  {	font: 16px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif; 
+			color: #707070;
+    			text-decoration:none;
+			outline:none
+}
+
+a.heading2:active  {
+	font: 16px Garamond, 'Gill Sans', Verdana, Helvetica, sans-serif;
+	color: #7DD2D5;
+	text-decoration: none;
+	outline: none
+}
+
+
+
+
+
+
+
+
+a.abstract  {		font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+
+
+a.abstract:link  {	font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+
+a.abstract:visited  {	font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+a.abstract:hover  {	font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #707070;
+    			text-decoration:none;
+			outline:none
+}
+a.abstract:active  {	font: 12px Gill Sans, Verdana, Helvetica, sans-serif; 
+			color: #7DD2D5;
+    			text-decoration:none;
+			outline:none
+}
+
+table
+{ 
+margin-left: auto;
+margin-right: auto;
+}
+.inner {
+	color: #00F;
+}
+.inner {
+	color: #0F0;
+}
